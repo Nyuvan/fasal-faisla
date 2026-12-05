@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-forest: #173c2c;
+  --color-forest-hover: #112e22;
+  --color-forest-muted: #265340;
+  --color-ivory: #f5f0e5;
+  --color-ivory-elevated: #fbf8f1;
+  --color-ivory-subtle: #ece4d3;
+  --color-harvest: #d5a93d;
+  --color-harvest-soft: #f3e6c3;
+  --color-harvest-ink: #6e5211;
+  --color-sage: #9dae92;
+  --color-sage-soft: #e6ece1;
+  --color-sage-ink: #364632;
+  --color-ink: #202820;
+  --color-ink-muted: #4e594e;
+  --color-ink-subtle: #6e786e;
+  --color-border-warm: #ddd4c1;
+  --color-border-strong: #c8bca4;
+  --color-danger: #9e2a2b;
+  --color-danger-soft: #f9ebeb;
+
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), var(--font-noto-devanagari), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+:root {
+  --ff-bg: #f5f0e5;
+  --ff-surface: #fbf8f1;
+  --ff-surface-subtle: #ece4d3;
+  --ff-ink: #202820;
+  --ff-ink-muted: #4e594e;
+  --ff-forest: #173c2c;
+  --ff-harvest: #d5a93d;
+  --ff-sage: #9dae92;
+  --ff-border: #ddd4c1;
+  --ff-shadow-card: 0 1px 2px rgba(23, 60, 44, 0.05), 0 1px 1px rgba(32, 40, 32, 0.04);
+  --ff-shadow-elevated: 0 8px 24px -6px rgba(23, 60, 44, 0.1), 0 2px 6px -1px rgba(32, 40, 32, 0.05);
+}
+
+body {
+  background-color: var(--ff-bg);
+  color: var(--ff-ink);
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+  letter-spacing: -0.015em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ff-card-shadow {
+  box-shadow: var(--ff-shadow-card);
+}
+
+.ff-elevated-shadow {
+  box-shadow: var(--ff-shadow-elevated);
+}
